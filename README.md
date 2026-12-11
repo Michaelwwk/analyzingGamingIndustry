@@ -1,3 +1,7 @@
+> ## 📊 [View the interactive dashboard](https://raw.githack.com/Michaelwwk/analyzingGamingIndustry/main/dashboard/index.html)
+>
+> Opens the rendered dashboard directly in your browser — objective, pipeline, models, charts and outcomes. (Source: [`dashboard/index.html`](dashboard/index.html))
+
 # Background
 In the ever-evolving digital landscape, the gaming industry is recognised as a dynamic and rapidly changing frontier. With millions more games available across numerous platforms, understanding and exploring the factors that influence a game's success has become paramount for game developers, publishers, and enthusiasts alike.
 
